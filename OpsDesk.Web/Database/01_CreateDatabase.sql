@@ -1,0 +1,6 @@
+
+IF DB_ID('OpsDeskDB') IS NULL
+BEGIN
+    CREATE DATABASE OpsDeskDB;
+END
+GO
