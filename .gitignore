@@ -1,0 +1,89 @@
+# Visual Studio temporary files
+**/.vs/
+
+# Compiled output
+**/bin/
+**/obj/
+
+# Build output
+**/Debug/
+**/Release/
+
+# NuGet packages
+/packages/
+
+# Test results
+**/TestResults/
+
+# Logs
+*.log
+# ==========================================
+# Visual Studio
+# ==========================================
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.cache
+
+# ==========================================
+# Compiled output - All projects
+# ==========================================
+**/bin/
+**/obj/
+[Bb]uild/
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# ==========================================
+# Published application output
+# ==========================================
+**/publish/
+**/Publish/
+**/Published/
+**/artifacts/
+**/App.Publish/
+
+# ==========================================
+# NuGet packages
+# ==========================================
+/packages/
+*.nupkg
+*.snupkg
+
+# Keep package configuration files tracked
+!packages.config
+
+# ==========================================
+# Unit test output
+# ==========================================
+**/TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ==========================================
+# Logs and temporary files
+# ==========================================
+*.log
+*.tmp
+*.temp
+
+# ==========================================
+# User-specific files
+# ==========================================
+*.pidb
+*.svclog
+*.pdb
+*.opendb
+*.VC.db
+
+# ==========================================
+# Deployment and local environment
+# ==========================================
+.env
+.env.*
+*.publish.xml.user

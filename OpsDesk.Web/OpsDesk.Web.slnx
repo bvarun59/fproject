@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="OpsDesk.Web.Tests/OpsDesk.Web.Tests.vbproj" />
+  <Project Path="OpsDesk.Web/OpsDesk.Web.vbproj" />
+  <Project Path="OpsDesk.Worker/OpsDesk.Worker.csproj" />
+</Solution>
